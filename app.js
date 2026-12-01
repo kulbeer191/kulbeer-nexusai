@@ -16,6 +16,14 @@
   var acIndex = -1;
   var hideTimer = null;
 
+  // Local HTML-escape for the autocomplete "Search for ..." line (NexusShield:
+  // the compare/recommender esc() helpers live in other IIFEs, not this scope).
+  function esc(s){
+    return String(s == null ? '' : s)
+      .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')
+      .replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  }
+
   var CAT_LABEL = {all:'All', agents:'Autonomous Agents', chat:'Chat & Writing',
     code:'Code & Dev', image:'Image Generation', video:'Video & Animation',
     voice:'Voice & Audio', marketing:'Marketing & SEO', productivity:'Productivity'};
@@ -194,7 +202,7 @@
       return '<button type="button" class="ac-item" data-href="' + m.href + '">' +
         m.title + ' <small>' + (CAT_LABEL[m.cat] || m.cat) + '</small></button>';
     }).join('');
-    html += '<button type="button" class="ac-item ac-search" data-search="1">Search for &ldquo;' + q + '&rdquo; &rarr;</button>';
+    html += '<button type="button" class="ac-item ac-search" data-search="1">Search for &ldquo;' + esc(q) + '&rdquo; &rarr;</button>';
     ac.innerHTML = html;
     ac.hidden = false;
     acIndex = -1;
@@ -382,7 +390,7 @@
       var out = '<a class="btn btn-small" href="' + esc(m.review) + '">Read Review →</a>';
       if (m.official) {
         out += '<br><a class="btn btn-ghost btn-small" href="' + esc(m.official) +
-          '" target="_blank" rel="noopener">Visit Official Site ↗</a>';
+          '" target="_blank" rel="noopener noreferrer">Visit Official Site ↗</a>';
       }
       return out;
     }));
@@ -641,7 +649,7 @@
           '<button type="button" class="btn btn-ghost btn-small rec-compare" data-review="' + esc(m.review) + '">+ Compare</button>';
         if (m.official) {
           out2 += '<a class="btn btn-ghost btn-small" href="' + esc(m.official) +
-            '" target="_blank" rel="noopener">Visit Official Site ↗</a>';
+            '" target="_blank" rel="noopener noreferrer">Visit Official Site ↗</a>';
         }
         return out2 + '</div></article>';
       }).join('') + '</div>';
