@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none'; form-action 'self' https://api.web3forms.com">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
 <link rel="icon" type="image/x-icon" href="../favicon.ico">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -69,6 +71,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "OpenClaw, yes — it has no paid tier at all; you only pay your model provider (for example Claude or OpenAI API usage). Hermes Agent needs its Plus plan at $20/mo for hosted tools and a Cloud agent, though it also has a free tier. If you never want a subscription, OpenClaw is the only one of the two with zero recurring cost."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does OpenClaw work inside WhatsApp and Telegram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — OpenClaw runs on your own machine and lives inside WhatsApp and Telegram, so you chat with your agent where you already chat. Hermes Agent is a hosted web product instead — its Plus plan ($20/mo) buys hosted tools and a Cloud agent, not a chat-app home."
       }
     }
   ]
@@ -149,10 +159,12 @@
 
 <h3>Can I run OpenClaw and Hermes Agent without a subscription?</h3>
 <p>OpenClaw, yes — it has no paid tier at all; you only pay your model provider (for example Claude or OpenAI API usage). Hermes Agent needs its Plus plan at $20/mo for hosted tools and a Cloud agent, though it also has a free tier. If you never want a subscription, OpenClaw is the only one of the two with zero recurring cost.</p>
+<h3>Does OpenClaw work inside WhatsApp and Telegram?</h3>
+<p>Yes — OpenClaw runs on your own machine and lives inside WhatsApp and Telegram, so you chat with your agent where you already chat. Hermes Agent is a hosted web product instead — its Plus plan ($20/mo) buys hosted tools and a Cloud agent, not a chat-app home.</p>
 <h2 style="margin-top:36px">Verdict</h2>
 <p>Pick OpenClaw if you want the free, community-backed assistant on your own hardware — no subscription, ever. Pick Hermes Agent if your work repeats and you want an agent that remembers context across weeks and writes its own skills to get faster — just budget $20/mo for Plus when you need hosted tools or a Cloud agent.</p>
 <p>Use case: a founder who lives in WhatsApp and Telegram — OpenClaw runs on their own machine inside those chat apps for free, while a consultant whose work repeats weekly (same client reports, same research) gets more from Hermes Agent's persistent memory and self-improving skills.</p>
-<p><a class="btn" href="https://openclaw.ai" target="_blank" rel="noopener">Visit OpenClaw ↗</a> &nbsp; <a class="btn btn-ghost" href="../sponsor.html">Feature your tool</a></p>
+<p><a class="btn" href="https://openclaw.ai" target="_blank" rel="noopener noreferrer">Visit OpenClaw ↗</a> &nbsp; <a class="btn btn-ghost" href="../sponsor.html">Feature your tool</a></p>
 <p style="color:#94a3b8;font-size:14px">Disclosure: NexusAI may earn a referral if you visit via our links. Sponsorship does not buy a positive review. Founder: Kulbeer.</p>
 </div></section>
 </main>
