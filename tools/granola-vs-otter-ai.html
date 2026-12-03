@@ -101,7 +101,7 @@
 <script>(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('siteNav');if(!b||!n)return;b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();</script>
 </div></header>
 <div id="sticky-compare" style="position:fixed;top:0;left:0;right:0;z-index:1000;background:#0f172a;border-bottom:1px solid #334155;padding:9px 16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center;font-size:14px;line-height:1.2;color:#e6edf7;transform:translateY(-110%);transition:transform .25s ease"><strong>Granola vs Otter</strong> &nbsp;·&nbsp; Granola Business $14/user/mo • Otter Pro $8.33/user/mo annual</div>
-<script>(function(){var bar=document.getElementById('sticky-compare');function onScroll(){var show=window.scrollY>500;bar.style.transform=show?'translateY(0)':'translateY(-110%)';document.body.style.paddingTop=show?bar.offsetHeight+'px':'0';}window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();</script>
+<script>(function(){var bar=document.getElementById('sticky-compare');var hdr=document.querySelector('header');function onScroll(){var show=window.scrollY>500;if(show){bar.style.top=(hdr?hdr.offsetHeight:0)+'px';}bar.style.transform=show?'translateY(0)':'translateY(-110%)';document.body.style.paddingTop=show?bar.offsetHeight+'px':'0';}window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();</script>
 
 
 <main>
@@ -153,7 +153,7 @@
 </div>
 
 <h2 style="margin-top:36px">Pricing at a glance</h2>
-<p style="color:#94a3b8">Prices change — always check the official site before buying.</p>
+<p style="color:#94a3b8">Prices change — always check the official site before buying. As of Dec 3, 2026, otter.ai/pricing also shows a Cyber Monday 50% off annual Pro/Business promo — time-limited, confirm on the official site.</p>
 <table class="table">
 <tr><th>Plan</th><th>Price</th><th>Best for</th></tr>
 <tr><td>Granola Basic</td><td>$0</td><td>Unlimited meetings, 30-day history</td></tr>
@@ -182,7 +182,7 @@
 
 <p>See also: <a href="best-ai-tools-for-meeting-notes.html">Best AI Tools for Meeting Notes</a> — the five best AI meeting notetakers ranked, with real 2026 prices and free-plan limits.</p>
 <p>New in Dec 2026: <a href="krisp.html">Krisp</a> — bot-free AI meeting notes with unlimited noise cancellation from $8/user/mo billed annually. Like Granola, no bot joins your call; unlike Granola, it also cleans the audio in real time.</p>
-<p><a class="btn" href="https://www.granola.ai/" target="_blank" rel="noopener noreferrer">Visit Granola ↗</a> &nbsp; <a class="btn btn-ghost" href="../sponsor.html">Feature your tool</a></p>
+<p><a class="btn" href="https://www.granola.ai/" target="_blank" rel="noopener noreferrer">Visit Granola ↗</a> &nbsp; <a class="btn" href="https://otter.ai" target="_blank" rel="noopener noreferrer">Visit Otter.ai ↗</a> &nbsp; <a class="btn btn-ghost" href="../sponsor.html">Feature your tool</a></p>
 <p style="color:#94a3b8;font-size:14px">Disclosure: NexusAI may earn a referral if you visit via our links. Sponsorship does not buy a positive review. Founder: Kulbeer.</p>
 </div></section>
 </main>
